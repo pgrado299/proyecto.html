@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unidad Educativa Provincia de Manabí</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Reset y tipografía */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+
+        /* Menú superior */
+        header {
+            background-color: #0078ff;
+            color: white;
+            padding: 15px 20px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        header h1 {
+            font-size: 24px;
+        }
+        nav {
+            margin-top: 10px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 20px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Contenedor principal */
+        .container {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+
+        /* Secciones */
+        section {
+            background-color: white;
+            margin-bottom: 20px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        section h2 {
+            color: #0078ff;
+            margin-bottom: 15px;
+        }
+
+        /* Imagen destacada */
+        #imagen-destacada {
+            text-align: center;
+        }
+        #imagen-destacada img {
+            max-width: 90%;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+            margin: 0 auto 20px;
+            display: block;
+        }
+
+        /* Chatbot botón */
+        #chat-button {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #ff5722;
+            color: white;
+            border: none;
+            padding: 15px 20px;
+            border-radius: 50px;
+            font-size: 16px;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+            transition: background-color 0.3s ease;
+        }
+        #chat-button:hover {
+            background-color: #e64a19;
+        }
+
+        /* Contenedor del iframe */
+        #chat-container {
+            position: fixed;
+            bottom: 90px;
+            right: 30px;
+            width: 350px;
+            height: 500px;
+            display: none;
+            border: 2px solid #0078ff;
+            border-radius: 10px;
+            overflow: hidden;
+            z-index: 200;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+        }
+        #chat-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Tabla comité */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        table th, table td {
+            border: 1px solid #ddd;
+            padding: 8px;
+        }
+        table th {
+            background-color: #0078ff;
+            color: white;
+            text-align: left;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            #chat-container {
+                width: 90%;
+                height: 400px;
+                right: 5%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Unidad Educativa Provincia de Manabí</h1>
+        <nav>
+            <a href="#historia">Historia</a>
+            <a href="#comite">Comité de Padres</a>
+            <a href="#especialidades">Especialidades</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <!-- Imagen destacada -->
+        <section id="imagen-destacada">
+            <img src="IMAGENES/imagen.jpg" alt="Imagen de la unidad educativa">
+        </section>
+
+        <section id="historia">
+            <h2>Historia</h2>
+            <p>En la actualidad con la reforma educativa transformada en UNIDAD EDUCATIVA FISCAL "PROVINCIA DE MANABÍ" del Cantón Puerto López, nos trasladamos a los años 70, a la otra parroquia Daniel López, donde un valioso grupo de padres de familias preocupados por la superación de sus hijos, lideraron una comitiva con la intención de conseguir que el gobierno militar de ese entonces creará en este rincón manabita un Colegio que albergará la imperiosa necesidad de los jóvenes ávidos de capacitarse y sacar a su pueblo adelante.</p>
+            <p>Es en el año de 1978 que el gobierno de las fuerzas armadas, mediante decreto N-a 3919, firmado por el ministro de educación y cultura, general de división Fernando Dobronsky Ojeda, y el subsecretario de educación Dr. Eduardo Garcés, crea el colegio que por falta de local, inicia sus labores por lapso de siete años donde actualmente funciona la ESCUELA FISCAL "ISIDORO BARRIGA", como colegio de ciclo básico, con la actividad de práctica de agropecuaria...</p>
+        </section>
+
+        <section id="comite">
+            <h2>Primer Comité de Padres de Familia</h2>
+            <table>
+                <tr>
+                    <th>Cargo</th>
+                    <th>Nombre</th>
+                </tr>
+                <tr>
+                    <td>Presidente</td>
+                    <td>Sr. Segundo Soledispa</td>
+                </tr>
+                <tr>
+                    <td>Vice-Presidente</td>
+                    <td>Sr. Teodoro González</td>
+                </tr>
+                <tr>
+                    <td>Secretaria</td>
+                    <td>Sra. Yolanda Moya de Núñez</td>
+                </tr>
+                <tr>
+                    <td>Tesorero</td>
+                    <td>Sr. Bernandino González</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="especialidades">
+            <h2>Especialidades</h2>
+            <ul>
+                <li>Contabilidad y Administración</li>
+                <li>Aplicaciones Informáticas</li>
+                <li>Información y Comercialización Turística</li>
+                <li>Comercialización y Ventas</li>
+                <li>Servicios de Cocina</li>
+            </ul>
+        </section>
+    </div>
+
+    <!-- Botón para abrir el chatbot -->
+    <button id="chat-button">💬 Chatbot</button>
+
+    <!-- Contenedor del chatbot -->
+    <div id="chat-container">
+        <iframe id="chatbot-frame" src=""></iframe>
+    </div>
+
+    <script>
+        const btn = document.getElementById("chat-button");
+        const chatContainer = document.getElementById("chat-container");
+        const iframe = document.getElementById("chatbot-frame");
+
+        btn.addEventListener("click", () => {
+            if (chatContainer.style.display === "none" || chatContainer.style.display === "") {
+                iframe.src = "https://www.stack-ai.com/chat/6961198f7e7ed73509366103-4RJrW5Mx5nMQ9rA5bNZO60";
+                chatContainer.style.display = "block";
+            } else {
+                chatContainer.style.display = "none";
+            }
+        });
+    </script>
+
+</body>
+</html>
